@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mature Content</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@200&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #000;
+      color: #fff;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    main {
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      box-sizing: border-box;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 9vw, 6rem);
+      font-weight: normal;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 48px;
+    }
+    .choices {
+      display: flex;
+      gap: 96px;
+    }
+    .choices a {
+      color: #fff;
+      font-family: "JetBrains Mono", "Courier New", monospace;
+      font-weight: 200;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      text-transform: lowercase;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+    }
+    .choices a:hover,
+    .choices a:focus {
+      border-bottom-color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Mature Content</h1>
+    <div class="choices">
+      <a href="#" id="go-back">go back</a>
+      <a href="https://www.banmallsantas.com/p/read">proceed</a>
+    </div>
+  </main>
+  <script>
+    // Works exactly like the browser's back button.
+    document.getElementById("go-back").addEventListener("click", function (e) {
+      e.preventDefault();
+      window.history.back();
+    });
+  </script>
+</body>
+</html>
